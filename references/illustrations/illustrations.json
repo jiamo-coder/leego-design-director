@@ -1,0 +1,254 @@
+[
+  {
+    "id": "illustration.calendar",
+    "variant": "blue",
+    "file": "illustration.calendar-blue.svg",
+    "sha256": "28d352709ada830596b657b2ba447b10158227fae3ce6c7cea114163da9029a6",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.calendar",
+    "variant": "amber",
+    "file": "illustration.calendar-amber.svg",
+    "sha256": "4dbd573f2ff7120642b1e0033d53b40a7d369423f1e37de342cd249172e20a46",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.calendar",
+    "variant": "mint",
+    "file": "illustration.calendar-mint.svg",
+    "sha256": "bc377d26b84c511a9d562015908d459d88cc44e87166ceaca5e4277219d752f0",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.headset",
+    "variant": "blue",
+    "file": "illustration.headset-blue.svg",
+    "sha256": "7f63039c3ff47722c5dbede7ae7a2568640e3e6374a4c44a38db5a4ac3a4d130",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.headset",
+    "variant": "amber",
+    "file": "illustration.headset-amber.svg",
+    "sha256": "ca044eab11cbcfe4ca701a62b5261abef63bfcc234b572ff27528c85a2917978",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.headset",
+    "variant": "mint",
+    "file": "illustration.headset-mint.svg",
+    "sha256": "cc99f946eeeb95c05feaeaef0f6a2875c7c85faebb05eaec852b837d52f0c697",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.layers",
+    "variant": "blue",
+    "file": "illustration.layers-blue.svg",
+    "sha256": "9c8dbd17891ada6dc3f28a3939c0463d2c6b6c6e4741e3dacce5664a09d70d04",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.layers",
+    "variant": "amber",
+    "file": "illustration.layers-amber.svg",
+    "sha256": "9bda555e09da0cb02ea4bcd100848de20e06402fb98c8a99c35a202e51f3da42",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.layers",
+    "variant": "mint",
+    "file": "illustration.layers-mint.svg",
+    "sha256": "98d2bc70935c26339271b0f8e2a9e23f5ced3d84922a0e54336f9c28df91b372",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.message",
+    "variant": "blue",
+    "file": "illustration.message-blue.svg",
+    "sha256": "4a3575a7d09b8b72f15b49cd456c8eb50e245fad73864d0208bb43d6b23f2e81",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.message",
+    "variant": "amber",
+    "file": "illustration.message-amber.svg",
+    "sha256": "68e4b012e008f71176c606443c57368233ce122b8a53bd61db25eeb436945705",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.message",
+    "variant": "mint",
+    "file": "illustration.message-mint.svg",
+    "sha256": "eea4563b74a682e700674e81f46db8b61e3a7dcd9ec3a91dea31d089caf64dc0",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.package",
+    "variant": "blue",
+    "file": "illustration.package-blue.svg",
+    "sha256": "ecb73d6a032a00bd81af3ba96a0f3f5cdece0a8d1a03c55c43a594e213c33033",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.package",
+    "variant": "amber",
+    "file": "illustration.package-amber.svg",
+    "sha256": "314cc464bf325077293d835a8e50a202c2105e14eb15c42f4b7611aae9e2c908",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.package",
+    "variant": "mint",
+    "file": "illustration.package-mint.svg",
+    "sha256": "7eab2437688711bec1720d3002ac461b21e08c1704dd8b7d14b48f9fb32c1cbe",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.receipt",
+    "variant": "blue",
+    "file": "illustration.receipt-blue.svg",
+    "sha256": "b25b25d6beb5f980e07f92346c803fb2d17cc9f4bb51074054108e3ee27fa24b",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.receipt",
+    "variant": "amber",
+    "file": "illustration.receipt-amber.svg",
+    "sha256": "ec63aca58063505ab6c165ca1e778864c73bc5035bc0ab6174b64ca05464e65a",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.receipt",
+    "variant": "mint",
+    "file": "illustration.receipt-mint.svg",
+    "sha256": "11c77fe34f35f29e9653d9c62d7cef892f7396a9a4a796e5f2882716f88db541",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.search",
+    "variant": "blue",
+    "file": "illustration.search-blue.svg",
+    "sha256": "8344b8016da736f99b31b01ba50d44815d7a725e26b5c08e5d6b26f8c002f979",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.search",
+    "variant": "amber",
+    "file": "illustration.search-amber.svg",
+    "sha256": "a1c3229734f638dbfd8bf8ac46f3b4c0e45c01eaa288acc51a10189a97bd2fbd",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.search",
+    "variant": "mint",
+    "file": "illustration.search-mint.svg",
+    "sha256": "1f9ff98db5f75d26f3e593afacf83822335d23112f254b2d893eea89146473a1",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.shield",
+    "variant": "blue",
+    "file": "illustration.shield-blue.svg",
+    "sha256": "d6a9da65dc19b69e5c11bb3ca64e31e928508e7ad1286f39a4ee116a6d4278f4",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.shield",
+    "variant": "amber",
+    "file": "illustration.shield-amber.svg",
+    "sha256": "7763dcef959a8631d44b10d156ad236ebd92fc2511de6ce443bc9d8929b41585",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.shield",
+    "variant": "mint",
+    "file": "illustration.shield-mint.svg",
+    "sha256": "4dc27f6d9924cf108c3e53810edd1eaa2671b650224a36ba1ac603adc6498988",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.shop",
+    "variant": "blue",
+    "file": "illustration.shop-blue.svg",
+    "sha256": "8b8a18c890e688366542caf96857f473712dc523e6b7abf82528b7a026bf2b1b",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.shop",
+    "variant": "amber",
+    "file": "illustration.shop-amber.svg",
+    "sha256": "873b97dcaf7d7242bbe6a166e718c8c82f89ee1627f401854811b3c361a67c4e",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.shop",
+    "variant": "mint",
+    "file": "illustration.shop-mint.svg",
+    "sha256": "7dfed03cbd53197c3d4de37878300d5c76c3f57b4fac93ac2a6d3dbe5a6c5f5c",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.table",
+    "variant": "blue",
+    "file": "illustration.table-blue.svg",
+    "sha256": "84e4a22a2ee9eb7cecc51d9644fa24d65813a0b04ef432595eceb3c0f30eced8",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.table",
+    "variant": "amber",
+    "file": "illustration.table-amber.svg",
+    "sha256": "c552eb14b4e52ef5667488618dc5c95990e52bc3c0fa0ba6e76a1e650fbbdede",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.table",
+    "variant": "mint",
+    "file": "illustration.table-mint.svg",
+    "sha256": "d331eb19117591cffa0312b748838a0d7de0bd5fe672bb5bccd3a074df265571",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.tag",
+    "variant": "blue",
+    "file": "illustration.tag-blue.svg",
+    "sha256": "38c1ce4c7889aab62b8d25b86c64ec03f7d1cd58b69753e932471e2356f97ce3",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.tag",
+    "variant": "amber",
+    "file": "illustration.tag-amber.svg",
+    "sha256": "fb5d522ec853f85bfb3283bd1f29455b752f1f6053b47ea046ba352fe23e5689",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.tag",
+    "variant": "mint",
+    "file": "illustration.tag-mint.svg",
+    "sha256": "4433aaa1709a9a5c260845b65fe8a55a2e0d1fb12ac8b35f5f0a22eb2b60f923",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.trend",
+    "variant": "blue",
+    "file": "illustration.trend-blue.svg",
+    "sha256": "5ee0770ac78a1c5ef23fc59951ba6eca834cdf588c37a931a37a835099558ac5",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.trend",
+    "variant": "amber",
+    "file": "illustration.trend-amber.svg",
+    "sha256": "e41d2333f8e115c5560736a294981094f44d5c6b6a25322d4bc2a88ca1dece4f",
+    "origin": "local-illustrations-1.0.0"
+  },
+  {
+    "id": "illustration.trend",
+    "variant": "mint",
+    "file": "illustration.trend-mint.svg",
+    "sha256": "508647ba107cb8ad3149f219b5028e0d339ccf084d59237d68994c2322b35513",
+    "origin": "local-illustrations-1.0.0"
+  }
+]

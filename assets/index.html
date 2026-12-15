@@ -1,0 +1,91 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:S;src:url(SourceHanSerifCN-Heavy.otf);font-weight:900}
+@font-face{font-family:S;src:url(SourceHanSerifCN-Bold.otf);font-weight:700}
+body{margin:0;background:black;overflow:hidden;color:#f8f4e9}main{position:absolute;transform-origin:0 0;width:940px;height:1671.111px;background-size:100% 100%}div{position:absolute;transform:translateY(-50%);white-space:nowrap;line-height:1}b{color:#f7c05b;font-weight:inherit}img{position:absolute;left:85px;top:61px;width:46px;filter:grayscale(1) brightness(1.65)}
+
+main{overflow:hidden;background:#101317 url(ground.svg) center/100% 100% no-repeat}
+section{position:absolute;inset:0;pointer-events:none;filter:drop-shadow(0 9px 11px #0006)}
+aside{position:absolute;inset:0;background-size:100% 100%}
+</style><main></main><script>
+let m=document.querySelector('main'),names=['01-观点转述','02-会员订阅','04-额度消耗','05-销售数据概览','09-额度池']
+function draw(i){
+let [num,label]=names[i].split('-')
+m.innerHTML='<img src="geetimer-g.svg">';
+const rect=(x,y,w,h,r)=>'M'+(x+r)+' '+y+'h'+(w-r*2)+'q'+r+' 0 '+r+' '+r+'v'+(h-2*r)+'q0 '+r+' '+(-r)+' '+r+'h'+(2*r-w)+'q'+(-r)+' 0 '+(-r)+' '+(-r)+'v'+(2*r-h)+'q0 '+(-r)+' '+r+' '+(-r)+'Z'
+const shapes=[
+'M59 195L366 194L365 161L589 147L593 193L781 192Q791 192 804 203L855 241Q869 251 869 266L870 578L59 579Z'+rect(663,756,232,204,16)+rect(663,1048,232,204,16),
+'M97 302L373 301L371 284L560 273L560 301L839 302L841 544C810 544 810 589 841 589L846 1209L99 1209L97 589C129 589 129 544 97 544Z',
+rect(86,260,765,303,21)+'M139 562H142V584H107V677L111 687L762 678Q840 673 807 573L753 584H139Z'+rect(86,1054,765,346,22),
+rect(57,371,827,380,26)+'M579 372V364H650V346L809 356L807 367L868 369V375Z'+rect(57,794,827,455,26),
+[0,293,585].map(x=>'M'+(68+x)+' 491l60 -2 -2 -17 95 -8 2 20 23 0 34 31 8 194 -212 10Z').join('')
+]
+m.insertAdjacentHTML('afterbegin','<section><aside style="background-image:url('+i+'.png);clip-path:path(\''+shapes[i]+'\')"></aside></section>')
+if(i===4){
+let dots=''
+function dot(x,y,r,c){dots+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>'}
+for(const x of [178,470,762])['#74664e','#95805b','#c99852','#ffca71'].forEach((c,j)=>dot(x,750+j*23,3.8+j*.42,c))
+for(let j=0;j<12;j++)for(let n=0;n<41;n++){
+const x=470+(n-20)*18.25,y=866+j*32
+const wave=[8,17,26,35].includes(n)
+let c=['#ffcb61','#f6b242','#eda437','#e79a32','#e69b37','#e9a23b'][j-6]
+if(j===4&&wave)c='#fff0bd'
+if(j===5&&n%9!==0)c=wave?'#ffbe4d':'#ffeac0'
+dot(x,y,j>=6?6.3:c?5.6:4.6,c||'#45474a')
+}
+m.insertAdjacentHTML('beforeend','<svg style="position:absolute;inset:0" width="940" height="1671"><defs><radialGradient id="amber"><stop stop-color="#ffb231" stop-opacity=".135"/><stop offset="1" stop-color="#ffad22" stop-opacity="0"/></radialGradient></defs><ellipse cx="470" cy="1060" rx="500" ry="225" fill="url(#amber)"/><path d="M102 844H80V1240H102M838 844H860V1240H838" stroke="#bfb599" fill="none" stroke-width="2.6"/>'+dots+'</svg>')
+}
+
+const k='#171617',a='#f7c05b',g='#c1c0bb'
+function t(x,y,size,str,color='inherit',font='S',align=0,extra=''){
+m.insertAdjacentHTML('beforeend','<div style="left:'+x+'px;top:'+y+'px;font-size:'+size+'px;font-family:'+(font==='S'?'S':'M,MiSans,PingFang SC,Microsoft YaHei,sans-serif')+';font-weight:'+(font==='S'?(size>=51||size===47?900:700):400)+';color:'+color+';transform:translate(-'+align+'%,-50%);'+extra+'">'+str+'</div>')}
+function line(x,y,w,c='#ffffff48',h=1){t(x,y,1,'',c,'M',0,'height:'+h+'px;width:'+w+'px;background:currentColor')}
+t(146,84,32,label,'#e5e3dc','M');t(852,84,33,num,g,'M',100)
+
+const captions=['这生意不赚钱，也做不大','开了一个月会员','个人使用记录','就来聊聊这事','全从一个池子里扣']
+t(470,1490,48,captions[i],'inherit','S',50)
+if(i===0){line(59,1002,835);for(let y of [855,1147])t(172,y,1,'',g,'M',0,'width:1px;height:178px;background:#ffffff55')}
+
+if(i===0){
+t(103,336,158,'马斯克',k);t(104,476,101,'谈起这门生意',k)
+t(510,543,1,'<svg width="225" height="35"><path d="M5 17 Q110 0 218 10 M15 30 Q108 15 193 21" fill="none" stroke="#ed7554" stroke-width="9" stroke-linecap="round"/></svg>')
+for(let j=0;j<2;j++){let y=853+292*j;t(108,y,39,j?'规模':'盈利',j?g:'#ff9c80','M',50);t(209,y,134,j?'做<b>不</b>大':'<b>不</b>赚钱')}
+
+}
+if(i===1){
+t(159,389,35,'会员订阅',k,'M');t(786,389,28,'费用示意','#706755','M',100)
+t(152,476,113,'Grok Bot',k)
+line(141,565,660,'#63544166',2);t(154,634,40,'会员费',k,'M');t(783,634,32,'USD','#2065ad','M',100)
+t(774,803,214,'<span style="color:#2065ad;font-size:115px">$ </span>200',k,'S',100)
+line(156,951,627,'#e9a32f',8)
+t(156,1018,37,'支付方式',k,'M');t(783,1018,44,'支付宝','#2065ad','S',100);line(156,1073,627,'#63544166')
+t(156,1126,37,'订阅周期',k,'M');t(783,1126,42,'一个月',k,'S',100)
+
+}
+if(i===2){
+t(138,350,43,'订阅周期',g,'M');t(800,347,78,'一个月',a,'S',100)
+t(142,502,27,'订阅开始',g,'M');t(801,502,27,'周期结束',g,'M',100)
+t(174,627,42,'实际使用',k);t(759,627,35,'Grok Bot',k,'M',100)
+t(111,843,241,'2',a);t(270,883,108,'晚');t(436,885,94,'额度<span style="color:#ff9076">见底</span>')
+t(774,1165,30,'剩余额度示意',g,'M',100)
+
+}
+if(i===3){
+t(470,244,109,'Geetimer <b>Bot</b>','inherit','S',50)
+let data=[['中心店',305686,'↓ 14.1%'],['滨江店',213823,'↑ 3.8%'],['城南店',121960,'↑ 6.9%']],total=data.reduce((s,r)=>s+r[1],0)
+const money=n=>'¥'+(n/100).toLocaleString('en-US',{minimumFractionDigits:2})
+t(109,444,33,'三店已收销售收入',g,'M');t(102,524,73,money(total))
+t(717,461,32,'中心店占比',k,'M',50);t(717,550,73,(100*data[0][1]/total).toFixed(1)+'%',k,'S',50)
+t(108,869,51,'门店排行');t(818,872,28,'按已收销售收入',g,'M',100)
+data.forEach(([n,v,d],j)=>{let y=971+j*101
+line(108,588+j*43,395*v/data[0][1],j?'#82cbb8':a,19);line(107,y-50,717)
+t(110,y,30,'0'+(j+1),j?g:a,'M');t(177,y,40,n);t(590,y,41,money(v),j?'inherit':a,'M',100,'font-weight:600');t(818,y,37,d,j?'#82e3bf':'#ff947c','M',100,'font-weight:600')})
+t(470,1320,30,'工作台示例 · 金额单位为元',g,'M',50);
+}
+if(i===4){
+t(470,323,119,'<span style="color:#93cbf1">共用</span><b>一份</b>额度','inherit','S',50)
+;['聊天','生图','跑任务'].forEach((s,j)=>t(178+292*j,657,47,s,k,'S',50,'rotate:-2deg'))
+t(470,1332,31,'额度消耗示意 · 不代表实际扣费比例',g,'M',50)
+}
+resize();return names[i]}
+function resize(){let s=Math.min(innerWidth/940,innerHeight/1671.111);m.style.transform='translateX('+(innerWidth-940*s)/2+'px) scale('+s+')'}
+let index=0;onresize=resize;onkeydown=e=>draw(index=(index+(e.key==='ArrowLeft'?4:1))%5);draw(0)
+</script>
