@@ -1,4 +1,4 @@
 interface:
-  display_name: "Leego Design Director · v1.5.0"
-  short_description: "按 R6 定稿把口播转成竖屏便签、经营图表与点阵额度池关键帧"
-  default_prompt: "用 $leego-design-director 按 R6 定稿将这段口播拆成 9:16 关键帧，输出单张图片、总览及剪辑建议。"
+  display_name: "Leego Design Director · v1.6.0"
+  short_description: "制作双尺寸封面、经营图表、对比分镜和竖屏关键帧"
+  default_prompt: "用 $leego-design-director 按用户需要制作封面或将口播拆成 9:16 关键帧，输出单张图片、总览及剪辑建议。"

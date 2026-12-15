@@ -1,6 +1,6 @@
 # Leego Design Director
 
-把经营口播转成 9:16 中文关键帧。含思源宋体、纸张模板、图表和 36 个业务插图变体。案例数据仅供演示。
+v1.6.0 支持双尺寸封面与 9:16 中文关键帧。见 [封面定稿](references/cover-v4.png) 和 [成片拆解](references/cover-and-cut.md)。现有导出脚本用于正片关键帧，封面按指南另排。含思源宋体、纸张模板、图表和 36 个业务插图变体。案例数据仅供演示。
 
 ![六帧参考](references/six-fusion.jpg)
 
